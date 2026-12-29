@@ -1,0 +1,295 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: Arial, sans-serif;
+  color: #252525;
+  background: #f7f8f6;
+}
+
+button,
+textarea {
+  font: inherit;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.header {
+  height: 76px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.logo {
+  color: #252525;
+  font-size: 22px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #66865c;
+}
+
+.github-button {
+  padding: 10px 16px;
+  border-radius: 6px;
+  background: #252525;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.github-button:hover {
+  background: #444;
+}
+
+.main {
+  width: min(680px, 90%);
+  margin: 0 auto;
+}
+
+.intro {
+  padding: 64px 0 36px;
+}
+
+.eyebrow {
+  color: #66865c;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.intro h1 {
+  margin: 16px 0;
+  font-size: clamp(36px, 6vw, 52px);
+  line-height: 1.15;
+}
+
+.intro p {
+  max-width: 440px;
+  color: #777;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.workspace {
+  padding: 28px;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+}
+
+.section-heading,
+.answer-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.section-heading h2,
+.answer-heading h2 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.step {
+  padding: 6px 8px;
+  border-radius: 5px;
+  background: #edf2e9;
+  color: #66865c;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.upload-section {
+  margin: 18px 0 28px;
+}
+
+.upload-box {
+  min-height: 140px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px dashed #cdd5c7;
+  border-radius: 6px;
+  background: #fafbf9;
+  text-align: center;
+  cursor: pointer;
+}
+
+.upload-box:hover {
+  border-color: #66865c;
+  background: #f5f8f2;
+}
+
+.upload-box strong {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+}
+
+.upload-box > span:last-child {
+  color: #888;
+  font-size: 12px;
+}
+
+.upload-icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 6px;
+  background: #edf2e9;
+  color: #66865c;
+  font-size: 22px;
+}
+
+.question-heading {
+  margin-bottom: 18px;
+}
+
+.question-form label {
+  display: block;
+  margin-bottom: 9px;
+  color: #666;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.question-form textarea {
+  width: 100%;
+  min-height: 100px;
+  padding: 14px;
+  resize: vertical;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+  color: #252525;
+  background: #fff;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.question-form textarea:focus {
+  border-color: #66865c;
+}
+
+.question-form textarea::placeholder {
+  color: #999;
+}
+
+.ask-button {
+  width: 100%;
+  margin-top: 12px;
+  padding: 13px;
+  border: none;
+  border-radius: 6px;
+  background: #66865c;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ask-button:hover:not(:disabled) {
+  background: #526f49;
+}
+
+.ask-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.answer-panel {
+  min-height: 115px;
+  margin-top: 28px;
+  padding: 20px;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  background: #f7f8f6;
+}
+
+.answer-heading {
+  margin-bottom: 12px;
+}
+
+.answer-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #66865c;
+}
+
+.answer-panel p {
+  margin: 0;
+  color: #666;
+  font-size: 13px;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.sources-section {
+  margin-top: 24px;
+}
+
+.sources-section h3 {
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.source-card {
+  margin-bottom: 12px;
+  padding: 14px;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.source-card strong {
+  color: #555;
+  font-size: 13px;
+}
+
+.source-card p {
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+footer {
+  padding: 26px 0 35px;
+  color: #999;
+  font-size: 11px;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .header {
+    height: 66px;
+    padding: 0 5%;
+  }
+
+  .intro {
+    padding: 44px 0 28px;
+  }
+
+  .workspace {
+    padding: 20px 16px;
+  }
+}

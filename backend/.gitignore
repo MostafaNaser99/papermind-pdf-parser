@@ -1,0 +1,38 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local databases and uploads
+chroma_db/
+uploads/
+
+# AWS Lambda deployment artifacts
+lambda_package/
+lambda_package.zip
+function_build/
+function_package.zip
+layer_build/
+lambda_layer.zip
+
+# Local test and benchmark outputs
+benchmark_results.json
+lambda-response.json
+
+# Temporary files and logs
+*.tmp
+*.log
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+
+lambda-config-backup.json
