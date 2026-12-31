@@ -10,7 +10,7 @@ PaperMind is a full-stack Retrieval-Augmented Generation (RAG) application that 
 ![PaperMind interface](docs/screenshots/interface.png)
 
 ### Document upload and indexing
-![PDF upload](docs/screenshots/upload.png)
+![PDF upload](docs/screenshots/udpload.png)
 
 ### AI-generated answer with source citations
 ![Answer and citations](docs/screenshots/answer.png)
