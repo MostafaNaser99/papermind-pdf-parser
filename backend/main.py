@@ -32,8 +32,7 @@ app = FastAPI()
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173",
-                   "https://main.d309c0omcxeekq.amplifyapp.com"
+    allow_origins=["http://localhost:5173"
     ],
     allow_credentials=True,
     allow_methods=["*"],
